@@ -1,92 +1,42 @@
-# Hi there 👋, I'm Benjamin Sigit
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Inter&size=35&pause=1000&center=true&vCenter=true&width=1000&lines=Information+Technology+Student+at+UGM;Creative+and+Detail-Oriented+Developer;A+Lifelong+Learner)](https://git.io/typing-svg)
+[![Benjamin Sigit — Software Engineering & AI. A rotating wireframe cube over the Milky Way in Komodo.](./profile/komodo.svg)](https://benjamin-sigit.vercel.app/)
 
-I'm a dedicated and adaptable Information Technology student at Universitas Gadjah Mada. I am a responsible team player with high initiative and a keen eye for detail. I'm always excited to take on new challenges and experiences that can help me grow my skills in software development and creative problem-solving.
+**Hi, I’m Benjamin.** I build software for AI agents and live video systems. I study Information Technology at Universitas Gadjah Mada in Yogyakarta, Indonesia.
 
-🎓 Studying Information Engineering at Universitas Gadjah Mada (2023 - Present)
-<br>
-🌱 I'm currently exploring new technologies and deepening my understanding of software development
-<br>
-📍 Based in Yogyakarta, Indonesia
+[Engineering portfolio ↗](https://benjamin-sigit.vercel.app/en/engineering)  ·  [LinkedIn](https://www.linkedin.com/in/benjamin-sigit-a04916291/)  ·  [Email](mailto:benjamin.sigit1@gmail.com)
 
-## 🛠️ My Skills
+## [AtomicRoot](https://benjamin-sigit.vercel.app/en/engineering/atomicroot)
 
-### Programming & Technical
-<p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.cplusplus.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://supabase.io/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="supabase" width="40" height="40"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" width="40" height="40"/>
-  </a>
-</p>
+**Can an AI agent still act if the data changes after approval?** I built a Python prototype that checks the version again just before each write. Here, both agents read version 7. A writes first, so B needs fresh approval.
 
-### Creative & Design
-<p align="center">
-  <a href="https://www.adobe.com/products/photoshop.html" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="photoshop" width="40" height="40"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/9/90/DaVinci_Resolve_17_logo.svg" alt="davinciresolve" width="40" height="40"/>
-  </a>
-</p>
+[![Agent A commits version 8. AtomicRoot sends agent B back for approval because its permission was tied to version 7.](./profile/atomicroot.svg)](https://benjamin-sigit.vercel.app/en/engineering/atomicroot)
 
-## 📊 My GitHub Stats
+In a paired evaluation, AtomicRoot accepted **0 of 304** actions with stale authorization. The [non-atomic baseline](https://benjamin-sigit.vercel.app/en/engineering/atomicroot) accepted **303**.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=benjminn&theme=dracula" alt="Benjamin Sigit's GitHub Streak" />
-  <br><br>
-  <img src="https://github-readme-stats.vercel.app/api?username=benjminn&show_icons=true&theme=dracula&rank_icon=github" alt="Benjamin Sigit's GitHub Stats" />
-  <br><br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=benjminn&layout=compact&theme=dracula" alt="Top Languages" />
-</p>
+## More engineering work
 
-## 📈 GitHub Metrics 
+**[SPEKTRA VMS](https://benjamin-sigit.vercel.app/en/engineering/antares-eazy-vms)**  `Go` `WebRTC` `FFmpeg`<br>
+I led our UGM capstone team and designed a multi-site video monitoring system. I worked on recording, cloud backup, camera health and AI search. We measured **1,012 ms** median live-view latency in our capstone tests. The case study uses the original name, Antares Eazy VMS.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/benjminn/benjminn/main/github-metrics.svg" alt="GitHub Metrics" />
-</div>
+**[Movie poster classifier](https://benjamin-sigit.vercel.app/en/engineering/movie-poster-vit)**  `PyTorch` `SigLIP`<br>
+Our team compared ResNet-50, CLIP and SigLIP across 14 genres. SigLIP led on the 50 test posters with a **0.6878 macro F1**. [Explore the dataset ↗](https://www.kaggle.com/datasets/benjaminsigit/computer-vision-poster-dataset)
 
-## 🐍 Beta buka gudang
+**[Golo Mori village portal](https://www.desagolomori.com/)**  `Next.js` `PostgreSQL`<br>
+During my community service in Komodo, I built a public website where residents and visitors can find village services, local attractions and public facilities.
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benjminn/benjminn/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/benjminn/benjminn/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/benjminn/benjminn/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
+**[TiketLaut](https://github.com/benjminn/TiketLaut)**  `C#` `.NET` `WPF`<br>
+I built a Windows ferry booking app that shows wave conditions alongside departure times and issues QR tickets.
 
-## 📫 Get In Touch
+## Tools I use
 
-<p align="center">
-  <a href="mailto:benjamin.sigit1@gmail.com">
-    <img src="https://img.shields.io/badge/Email-benjamin.sigit1%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <br><br>
-  <a href="https://github.com/benjminn">
-    <img src="https://img.shields.io/badge/GitHub-benjminn-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="./profile/stack-mobile.svg">
+  <img width="100%" alt="Python, PyTorch, Go, TypeScript, React, Next.js, Supabase and Docker" src="./profile/stack.svg">
+</picture>
+
+[Repositories](https://github.com/benjminn?tab=repositories)  ·  [Metrics](https://github.com/benjminn/benjminn/blob/main/github-metrics.svg)  ·  [Lumakara](https://benjamin-sigit.vercel.app/en/visuals)
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./profile/still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benjminn/benjminn/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" alt="My GitHub contributions" src="https://raw.githubusercontent.com/benjminn/benjminn/output/github-contribution-grid-snake.svg">
+</picture>
